@@ -1,6 +1,6 @@
 # 📦 Sistema de Gerenciamento de Estoque
 
-Este projeto tem como objetivo implementar um sistema de gerenciamento de estoque, baseado em entrevistas com o Domain Expert, seguindo conceitos de **DDD (Domain-Driven Design)**.
+Este projeto tem como objetivo implementar um sistema de gerenciamento de estoque, seguindo conceitos de **DDD (Domain-Driven Design)**.
 
 ---
 
